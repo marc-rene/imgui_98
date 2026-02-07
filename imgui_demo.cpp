@@ -8424,7 +8424,7 @@ bool ImGui::ShowStyleSelector(const char* label)
     // FIXME: This is a bit tricky to get right as style are functions, they don't register a name nor the fact that one is active.
     // So we keep track of last active one among our limited selection.
     static int style_idx = -1;
-    const char* style_names[] = { "Dark", "Light", "Classic" };
+    const char* style_names[] = { "Dark", "Light", "Classic", "Windows 98" };
     bool ret = false;
     if (ImGui::BeginCombo(label, (style_idx >= 0 && style_idx < IM_COUNTOF(style_names)) ? style_names[style_idx] : ""))
     {
@@ -8439,6 +8439,7 @@ bool ImGui::ShowStyleSelector(const char* label)
                 case 0: ImGui::StyleColorsDark(); break;
                 case 1: ImGui::StyleColorsLight(); break;
                 case 2: ImGui::StyleColorsClassic(); break;
+                case 3: ImGui::StyleWin98(); break;
                 }
             }
             else if (style_idx == n)

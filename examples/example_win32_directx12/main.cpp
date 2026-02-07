@@ -143,7 +143,7 @@ int main(int, char**)
     //io.ConfigViewportsNoTaskBarIcon = true;
 
     // Setup Dear ImGui style
-    ImGui::StyleColorsDark();
+    ImGui::StyleWin98();
     //ImGui::StyleColorsLight();
 
     // Setup scaling
